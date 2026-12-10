@@ -1,0 +1,15 @@
+#pragma once
+
+template<typename T>
+class TComponentPtr;
+
+class CEntityComponentCargoDebugHelper;
+class CEntityComponentCargoInterface;
+class CEntityComponentResourceContainer;
+
+using CEntityComponentCargoDebugHelperPtr = TComponentPtr<CEntityComponentCargoDebugHelper>;
+using CEntityComponentCargoDebugHelperConstPtr = TComponentPtr<const CEntityComponentCargoDebugHelper>;
+using CEntityComponentCargoInterfacePtr = TComponentPtr<CEntityComponentCargoInterface>;
+using CEntityComponentCargoInterfaceConstPtr = TComponentPtr<const CEntityComponentCargoInterface>;
+using CEntityComponentResourceContainerPtr = TComponentPtr<CEntityComponentResourceContainer>;
+using CEntityComponentResourceContainerConstPtr = TComponentPtr<const CEntityComponentResourceContainer>;
